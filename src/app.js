@@ -8,9 +8,9 @@ import "./assets/img/4geeks.ico";
 window.onload = function() {
   //write your code here
 let who = ['Alvaro', 'My Dad', 'My Mom', 'Arianna', 'My brother'];
-let action = ['dropped', 'ate', 'burned', 'forgot to take', 'missed'];
+let action = ['dropped', 'ate', 'burned', 'forgot to take', 'lost'];
 let what = ['the gift', 'my cake', 'my food', 'my phone', 'the subway' ];
-let when = ['while we were walking', 'In my birthday', 'when I left to work', 'when I left for training', 'when I were at Madrid'];
+let when = ['while we were walking', 'In my birthday', 'when I left to work', 'when I left for training', 'when we were at Madrid'];
 
 let randomWho = Math.floor (Math.random() * who.length);
 let randomAction = Math.floor (Math.random() * action.length);
